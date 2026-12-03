@@ -8,5 +8,6 @@ git status
 git log
 git checkout <branch_name>
 git checkout -b <branch_name>
+git merge <branch_name>
 
 ```
